@@ -3,6 +3,8 @@
 A reusable Rust workspace starter for developers building maintainable applications with automated GitHub Actions CI, conventional commits, cross-platform tooling, data pipelines, and machine-learning experiments.
 
 [![Rust](https://img.shields.io/badge/Rust-1.95.0-143055?logo=rust&logoColor=white)](https://rust-lang.org)
+[![Git](https://img.shields.io/badge/git-2.43.0+-F1502F?logo=git&logoColor=orange)](https://git-scm.com/)
+[![Bash](https://img.shields.io/badge/Bash-5.2.21+-121011?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

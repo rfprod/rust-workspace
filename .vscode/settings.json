@@ -7,7 +7,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[sh]": {
-    "editor.defaultFormatter": "timonwong.shellcheck"
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "[shellscript]": {
     "editor.defaultFormatter": "foxundermoon.shell-format"
@@ -36,7 +36,7 @@
   "shellcheck.enable": true,
   "shellcheck.enableQuickFix": false,
   "shellcheck.exclude": [],
-  "shellcheck.executablePath": "shellcheck",
+  "shellcheck.executablePath": "/usr/bin/shellcheck",
   "shellcheck.ignorePatterns": {
     "**/.git/objects/**": true,
     "**/.git/subtree-cache/**": true,
