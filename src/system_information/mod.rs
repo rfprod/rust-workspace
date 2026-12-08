@@ -1,6 +1,7 @@
 //! System information module.
 
 use colored::Colorize;
+use core::panic;
 use std::{cmp::Ordering, env::args, io};
 use sysinfo::{Components, Disks, System};
 
@@ -33,7 +34,12 @@ impl SystemInformation {
 
         let subprogram_index = self.choose_subprogram(args.subprogram);
 
-        let mut system = sysinfo::System::new_all();
+        let mut system = match sysinfo::System::new_all() {
+            Ok(res) => res,
+            Err(err) => {
+                panic!("Could not get a System instance. {:?}", err);
+            }
+        };
         system.refresh_all();
 
         match subprogram_index {
@@ -172,7 +178,12 @@ impl SystemInformation {
     /// Print the temperature of the components.
     fn print_components_temperature(&mut self, system: System) -> System {
         println!("\n{}", "Components temperature:".green());
-        let components = Components::new_with_refreshed_list();
+        let components = match Components::new_with_refreshed_list() {
+            Ok(res) => res,
+            Err(err) => {
+                panic!("Could not get Components. {:?}", err);
+            }
+        };
         for component in &components {
             println!("{:?}", component);
         }
@@ -182,7 +193,12 @@ impl SystemInformation {
     /// Print the disks information.
     fn print_disks_info(&mut self, system: System) -> System {
         println!("\n{}", "Disks information:".green());
-        let disks = Disks::new_with_refreshed_list();
+        let disks = match Disks::new_with_refreshed_list() {
+            Ok(res) => res,
+            Err(err) => {
+                panic!("Could not get Disks. {:?}", err);
+            }
+        };
         for disk in &disks {
             println!("{:?}", disk);
         }
